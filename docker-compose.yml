@@ -1,0 +1,13 @@
+services:
+  coze-agent:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      # 替换成你自己的 API Key（豆包或其他模型）
+      COZE_WORKLOAD_IDENTITY_API_KEY: "your-api-key-here"
+      # Coze 集成模型 base URL
+      COZE_INTEGRATION_MODEL_BASE_URL: "https://ark.cn-beijing. volcengine.com"
+      # 可选：调整日志级别
+      LOG_LEVEL: "INFO"
+    restart: unless-stopped

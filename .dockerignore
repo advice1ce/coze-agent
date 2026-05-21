@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+*.md
+.coze
+.env
+.idea
+.vscode
+*.log
+node_modules
+.DS_Store
